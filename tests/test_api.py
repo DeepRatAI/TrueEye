@@ -2,9 +2,18 @@
 
 These tests cover the health endpoint and the analyse endpoint in local mode. Remote
 mode is not tested because it requires a live LangFlow service and API key.
+
+Note: These tests require the 'api' optional dependencies (FastAPI, etc.)
+      Install with: pip install trueeye[api]
 """
 
 import os
+
+import pytest
+
+# Skip all tests in this module if FastAPI is not installed
+pytest.importorskip("fastapi", reason="FastAPI not installed. Install with: pip install trueeye[api]")
+
 from fastapi.testclient import TestClient
 
 from trueeye.api import create_app
