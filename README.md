@@ -1,206 +1,409 @@
-# 🧿 TrueEye v0.1.0![TrueEye Banner](banner.gif)
+# TrueEye v0.1.0# 🧿 TrueEye v0.1.0![TrueEye Banner](banner.gif)
 
 
 
-[![Tests](https://github.com/DeepRatAI/TrueEye/actions/workflows/tests.yml/badge.svg)](https://github.com/DeepRatAI/TrueEye/actions/workflows/tests.yml)[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Tests](https://github.com/DeepRatAI/TrueEye/actions/workflows/tests.yml/badge.svg)](https://github.com/DeepRatAI/TrueEye/actions/workflows/tests.yml)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)[![FastAPI](https://img.shields.io/badge/FastAPI-0.68+-green.svg)](https://fastapi.tiangolo.com)
-
-[![LangFlow Ready](https://img.shields.io/badge/LangFlow-Ready-purple.svg)](https://github.com/logspace-ai/langflow)
-
-**TrueEye** is a mock-based vision and text analysis tool designed for testing and development. It provides captioning, Visual Question Answering (VQA), and text generation capabilities without requiring GPU, network access, or heavy model downloads.[![NixOS](https://img.shields.io/badge/NixOS-Reproducible-blue.svg)](https://nixos.org/)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)[![Tests](https://github.com/DeepRatAI/TrueEye/actions/workflows/tests.yml/badge.svg)](https://github.com/DeepRatAI/TrueEye/actions/workflows/tests.yml)[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 
+
+Mock-based vision and text analysis tool for testing and development. Provides image captioning, VQA, and text generation without GPU or network dependencies.[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+
+
+
+## Quickstart[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)[![FastAPI](https://img.shields.io/badge/FastAPI-0.68+-green.svg)](https://fastapi.tiangolo.com)
+
+
+
+```bash[![LangFlow Ready](https://img.shields.io/badge/LangFlow-Ready-purple.svg)](https://github.com/logspace-ai/langflow)
+
+# Install
+
+pip install -e .**TrueEye** is a mock-based vision and text analysis tool designed for testing and development. It provides captioning, Visual Question Answering (VQA), and text generation capabilities without requiring GPU, network access, or heavy model downloads.[![NixOS](https://img.shields.io/badge/NixOS-Reproducible-blue.svg)](https://nixos.org/)
+
+
+
+# Generate caption
+
+trueeye caption --image sample.png
 
 This v0.1.0 release provides a lightweight, deterministic package suitable for CI/CD pipelines, testing workflows, and offline development environments.# 🧿 TrueEye — Intelligent Media Literacy System
 
+# Visual Question Answering
+
+trueeye vqa --image sample.png --question "What is this?"
 
 
-## ✨ Features**TrueEye** is an AI‑powered tool designed to analyze news articles and web
 
-content to detect narrative bias, identify the target audience and reveal
+# Python API## ✨ Features**TrueEye** is an AI‑powered tool designed to analyze news articles and web
 
-- 🖼️ **Image Captioning** - Generate mock captions for imageshidden intentions or manipulative rhetorical structures. In other words, it
+python -c "from trueeye.pipeline import run_task; print(run_task('caption', 'sample.png'))"
 
-- ❓ **Visual Question Answering (VQA)** - Answer questions about imagesdoesn't just detect fake news — it analyzes **who** the content is written
+```content to detect narrative bias, identify the target audience and reveal
 
-- 📝 **Text Generation** - Generate mock text from promptsfor and **why**.
 
-- 📊 **Text Analysis** - Analyze text content (word count, entities, etc.)
 
-- 🎯 **Deterministic Output** - Consistent, predictable mock responsesThis repository provides a production‑grade Python package containing both
+See [examples/00_quickstart.ipynb](examples/00_quickstart.ipynb) for interactive examples.- 🖼️ **Image Captioning** - Generate mock captions for imageshidden intentions or manipulative rhetorical structures. In other words, it
 
-- 🚀 **Zero Dependencies on ML Models** - No GPU, no model downloads, no networkthe REST API and a simple frontend. The code is structured under
+
+
+## Features- ❓ **Visual Question Answering (VQA)** - Answer questions about imagesdoesn't just detect fake news — it analyzes **who** the content is written
+
+
+
+- Image captioning with mock outputs- 📝 **Text Generation** - Generate mock text from promptsfor and **why**.
+
+- Visual Question Answering (VQA)
+
+- Text generation and analysis- 📊 **Text Analysis** - Analyze text content (word count, entities, etc.)
+
+- Deterministic, reproducible results
+
+- Zero ML model dependencies- 🎯 **Deterministic Output** - Consistent, predictable mock responsesThis repository provides a production‑grade Python package containing both
+
+- No GPU or network required
+
+- CLI and Python API- 🚀 **Zero Dependencies on ML Models** - No GPU, no model downloads, no networkthe REST API and a simple frontend. The code is structured under
+
+- CI/CD friendly
 
 - 🧪 **Test-Friendly** - Perfect for CI/CD and automated testing`src/trueeye` with proper type hints, tests, continuous integration and
 
+## Installation
+
 - 🔧 **CLI & Python API** - Use via command-line or programmaticallydevelopment tooling. A local analysis stub is provided for offline testing.
 
+### From Source
 
 
-## 📦 Installation## 🚀 Demo
 
+```bash
 
+git clone https://github.com/DeepRatAI/TrueEye.git## 📦 Installation## 🚀 Demo
+
+cd TrueEye
+
+pip install -e .
+
+```
 
 ### From PyPI (when published)The previous Hugging Face Space demo is no longer maintained. You can run
+
+### Optional Dependencies
 
 your own instance locally using the instructions below.
 
 ```bash
 
+# For future LLM integration```bash
+
+pip install trueeye[llm]
+
 pip install trueeye## 🚀 Usage Options
 
-```
+# For future OCR capabilities
 
-TrueEye offers **two usage modes** depending on your needs:
-
-### From Source
-
-### 🏗️ **Option A: Complete Application (Recommended for production)**
-
-```bash
-
-# Clone the repository- ✅ **Modern web interface** with custom UI
-
-git clone https://github.com/DeepRatAI/TrueEye.git- ✅ **Robust REST API** with FastAPI
-
-cd TrueEye- ✅ **Reproducible environment** with Nix/NixOS
-
-- ✅ **Automatic setup** with a single command
-
-# Install in editable mode- ✅ **Integrated tests** and complete documentation
-
-pip install -e .- ✅ **Offline mode** for development without external APIs
-
-```
-
-👉 **Quick start**: `./start.sh` (See complete instructions below)
-
-### With Optional Dependencies
-
-### ⚡ **Option B: Direct LangFlow Flow (Quick to try)**
-
-```bash
-
-# For future LLM integration (not used in v0.1.0)- ✅ **5-minute setup** by importing `TrueEyeBeta.json`
-
-pip install trueeye[llm]- ✅ **No complex configurations** - just import and use
-
-- ✅ **Visual playground** integrated in LangFlow
-
-# For future OCR integration (not used in v0.1.0)- ✅ **Easy to modify** prompts and logic from the UI
-
-pip install trueeye[ocr]- ✅ **Cross-platform** - works on any OS
+pip install trueeye[ocr]```
 
 
 
-# For FastAPI legacy mode (not used in v0.1.0)👉 **See**: [`README_FLOW.md`](README_FLOW.md) for flow instructions
+# For legacy FastAPI modeTrueEye offers **two usage modes** depending on your needs:
 
 pip install trueeye[api]
 
----
+### From Source
 
 # For development
 
-pip install trueeye[dev]## 🧩 What Does TrueEye Do?
+pip install trueeye[dev]### 🏗️ **Option A: Complete Application (Recommended for production)**
 
 ```
 
-When given a news article URL, **TrueEye** performs three consecutive
+```bash
 
-## 🚀 Usageanalyses:
+## Usage
 
+# Clone the repository- ✅ **Modern web interface** with custom UI
 
+### Command-Line Interface
 
-### Command-Line Interface (CLI)1. **Bias & Narrative Tone** — Detects narrative polarity (positive,
+git clone https://github.com/DeepRatAI/TrueEye.git- ✅ **Robust REST API** with FastAPI
 
-   negative, neutral), identifies rhetorical strategies (fear, polarization,
+```bash
 
-#### Generate Image Caption   irony) and summarizes the content while flagging questionable claims.
+# Generate captioncd TrueEye- ✅ **Reproducible environment** with Nix/NixOS
 
-2. **Audience Profiling** — Infers demographic and emotional profile of
+trueeye caption --image photo.jpg
 
-```bash   the target reader and identifies values, beliefs or cognitive biases being
+- ✅ **Automatic setup** with a single command
 
-trueeye caption --image photo.jpg   exploited.
+# Visual Question Answering
 
-```3. **Intent & Risk Evaluation** — Detects manipulative discourse or hidden
-
-   agendas and highlights information gaps and potential societal risk.
-
-Output:
-
-```The report includes links to trustworthy sources for fact‑checking.
-
-mock caption: a sample image for testing purposes
-
-```## ⚙️ Architecture Overview
+trueeye vqa --image photo.jpg --question "What color is the sky?"# Install in editable mode- ✅ **Integrated tests** and complete documentation
 
 
 
-#### Visual Question AnsweringThe project consists of two main components:
-
-
-
-```bash- 🧠 **Backend** — A REST API built with **FastAPI** and packaged as a
-
-trueeye vqa --image photo.jpg --question "What color is the sky?"  Python library. The API is created via `trueeye.create_app()` and can be
-
-```  run using `uvicorn`.
-
-- 🧱 **Frontend** — A minimal static web interface built with TailwindCSS
-
-Output:  (served from the package's static directory). It allows users to input a
-
-```  URL, trigger analysis and view the result.
-
-mock answer: this is a test response (question: What color is the sky?)
-
-```The heavy lifting is performed by a remote LangFlow pipeline via the
-
-`FLOW_API_URL` environment variable. For offline testing you can set
-
-#### Analyze Image`TE_PROVIDER=local` and the API will return a stubbed response.
-
-
-
-```bash## 📁 Project Structure
+# Full analysispip install -e .- ✅ **Offline mode** for development without external APIs
 
 trueeye analyze --image photo.jpg --mode full
 
-``````
+```
 
-TrueEye_v1/
+# Save output
 
-#### Save Output to File├── src/trueeye/
+trueeye caption --image photo.jpg --output result.txt👉 **Quick start**: `./start.sh` (See complete instructions below)
 
-│   ├── __init__.py      # Exposes create_app()
 
-```bash│   ├── api.py           # FastAPI application factory and endpoints
 
-trueeye caption --image photo.jpg --output caption.txt│   ├── models.py        # Pydantic models
+# Check version### With Optional Dependencies
 
-```│   ├── utils.py         # Helper functions
+trueeye --version
 
-│   └── static/
+```### ⚡ **Option B: Direct LangFlow Flow (Quick to try)**
 
-#### Check Version│       └── index.html   # Frontend UI
 
-├── tests/               # Test suite
 
-```bash├── pyproject.toml       # Project metadata and dependencies
+### Python API```bash
 
-trueeye --version├── .pre-commit-config.yaml
 
-```├── .github/workflows/ci.yml
 
-├── CONTRIBUTING.md
+```python# For future LLM integration (not used in v0.1.0)- ✅ **5-minute setup** by importing `TrueEyeBeta.json`
 
-### Python API├── CODE_OF_CONDUCT.md
+from trueeye import pipeline
 
-├── SECURITY.md
+pip install trueeye[llm]- ✅ **No complex configurations** - just import and use
+
+# Caption generation
+
+caption = pipeline.run_task("caption", image_path="photo.jpg")- ✅ **Visual playground** integrated in LangFlow
+
+print(caption)
+
+# For future OCR integration (not used in v0.1.0)- ✅ **Easy to modify** prompts and logic from the UI
+
+# Visual Question Answering
+
+answer = pipeline.run_task("vqa", image_path="photo.jpg", text="What is this?")pip install trueeye[ocr]- ✅ **Cross-platform** - works on any OS
+
+print(answer)
+
+
+
+# Text generation
+
+from trueeye import textgen# For FastAPI legacy mode (not used in v0.1.0)👉 **See**: [`README_FLOW.md`](README_FLOW.md) for flow instructions
+
+text = textgen.generate_text("Tell me a story", max_length=100)
+
+print(text)pip install trueeye[api]
+
+```
+
+---
+
+## Testing
+
+# For development
+
+```bash
+
+# Run all testspip install trueeye[dev]## 🧩 What Does TrueEye Do?
+
+pytest
+
+```
+
+# Run with coverage
+
+pytest --cov=trueeye --cov-report=term-missingWhen given a news article URL, **TrueEye** performs three consecutive
+
+
+
+# Run specific test## 🚀 Usageanalyses:
+
+pytest tests/test_smoke.py::test_pipeline_caption
+
+```
+
+
+
+All tests use temporary images and produce deterministic outputs. No GPU or network required.### Command-Line Interface (CLI)1. **Bias & Narrative Tone** — Detects narrative polarity (positive,
+
+
+
+## Project Structure   negative, neutral), identifies rhetorical strategies (fear, polarization,
+
+
+
+```#### Generate Image Caption   irony) and summarizes the content while flagging questionable claims.
+
+TrueEye/
+
+├── src/trueeye/2. **Audience Profiling** — Infers demographic and emotional profile of
+
+│   ├── __init__.py      # Package initialization
+
+│   ├── pipeline.py      # Task orchestration```bash   the target reader and identifies values, beliefs or cognitive biases being
+
+│   ├── vision.py        # Image analysis
+
+│   ├── textgen.py       # Text generationtrueeye caption --image photo.jpg   exploited.
+
+│   ├── cli.py           # Command-line interface
+
+│   └── api.py           # FastAPI app (optional)```3. **Intent & Risk Evaluation** — Detects manipulative discourse or hidden
+
+├── tests/
+
+│   ├── test_smoke.py    # Smoke tests   agendas and highlights information gaps and potential societal risk.
+
+│   └── test_api.py      # API tests (optional)
+
+├── examples/Output:
+
+│   └── 00_quickstart.ipynb
+
+├── .github/```The report includes links to trustworthy sources for fact‑checking.
+
+│   └── workflows/
+
+│       └── tests.yml    # CI/CDmock caption: a sample image for testing purposes
+
+└── pyproject.toml       # Package configuration
+
+``````## ⚙️ Architecture Overview
+
+
+
+## Development
+
+
+
+```bash#### Visual Question AnsweringThe project consists of two main components:
+
+# Clone and setup
+
+git clone https://github.com/DeepRatAI/TrueEye.git
+
+cd TrueEye
+
+python -m venv venv```bash- 🧠 **Backend** — A REST API built with **FastAPI** and packaged as a
+
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+
+pip install -e ".[dev]"trueeye vqa --image photo.jpg --question "What color is the sky?"  Python library. The API is created via `trueeye.create_app()` and can be
+
+
+
+# Run tests```  run using `uvicorn`.
+
+pytest
+
+- 🧱 **Frontend** — A minimal static web interface built with TailwindCSS
+
+# Run linters
+
+ruff check src/Output:  (served from the package's static directory). It allows users to input a
+
+mypy src/
+
+``````  URL, trigger analysis and view the result.
+
+
+
+## Roadmapmock answer: this is a test response (question: What color is the sky?)
+
+
+
+### v0.1.0 (Current)```The heavy lifting is performed by a remote LangFlow pipeline via the
+
+- Mock-based vision and text analysis
+
+- CLI with caption, vqa, analyze commands`FLOW_API_URL` environment variable. For offline testing you can set
+
+- Python API
+
+- Comprehensive tests#### Analyze Image`TE_PROVIDER=local` and the API will return a stubbed response.
+
+- CI/CD with GitHub Actions
+
+
+
+### v0.2.0 (Planned)
+
+- Real computer vision models (optional)```bash## 📁 Project Structure
+
+- Hugging Face Transformers integration
+
+- OCR capabilitiestrueeye analyze --image photo.jpg --mode full
+
+- Enhanced CLI features
+
+- Batch processing``````
+
+
+
+### v0.3.0 (Future)TrueEye_v1/
+
+- Media literacy analysis
+
+- Bias detection#### Save Output to File├── src/trueeye/
+
+- Web UI and API server
+
+- LangFlow integration│   ├── __init__.py      # Exposes create_app()
+
+
+
+## Contributing```bash│   ├── api.py           # FastAPI application factory and endpoints
+
+
+
+Contributions are welcome. Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.trueeye caption --image photo.jpg --output caption.txt│   ├── models.py        # Pydantic models
+
+
+
+## License```│   ├── utils.py         # Helper functions
+
+
+
+This project is licensed under the MIT License. See [LICENSE.txt](LICENSE.txt) for details.│   └── static/
+
+
+
+## Author#### Check Version│       └── index.html   # Frontend UI
+
+
+
+**Gonzalo Romero (DeepRat)**├── tests/               # Test suite
+
+
+
+- Website: [deeprat.tech](https://deeprat.tech)```bash├── pyproject.toml       # Project metadata and dependencies
+
+- Hugging Face: [@DeepRat](https://huggingface.co/DeepRat)
+
+- GitHub: [@DeepRatAI](https://github.com/DeepRatAI)trueeye --version├── .pre-commit-config.yaml
+
+- LinkedIn: [Gonzalo Romero](https://www.linkedin.com/in/gonzalo-romero-b9b5b4355)
+
+- Medium: [@hermmes.ia](https://medium.com/@hermmes.ia)```├── .github/workflows/ci.yml
+
+
+
+## Support├── CONTRIBUTING.md
+
+
+
+- Issues: [GitHub Issues](https://github.com/DeepRatAI/TrueEye/issues)### Python API├── CODE_OF_CONDUCT.md
+
+- Discussions: [GitHub Discussions](https://github.com/DeepRatAI/TrueEye/discussions)
+
+- Email: info@deeprat.tech├── SECURITY.md
+
 
 #### Basic Usage├── LICENSE.txt          # Non‑commercial license
 
